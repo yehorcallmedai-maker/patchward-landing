@@ -11,14 +11,14 @@
 # rather than silent.
 
 - id: test-count
-  value: "565 passed, 3 skipped"
-  verified: 2026-08-08
-  source: "Yehor's machine, Python 3.14.4 — real gate run, not self-reported"
+  value: "600 passed, 2 skipped"
+  verified: 2026-12-22
+  source: "Clean Linux container, main branch at release 0.1.1. Supersedes 565 passed, 3 skipped (2026-08-08)"
 
 - id: coverage
-  value: "91.20%"
-  verified: 2026-08-08
-  source: "Yehor's machine, Python 3.14.4 — same run as test-count"
+  value: "92.20%"
+  verified: 2026-12-22
+  source: "Same run as test-count. Supersedes 91.20% (2026-08-08)"
 
 - id: scanner-list
   value: "Semgrep, Bandit, pip-audit, Trivy, ESLint"
